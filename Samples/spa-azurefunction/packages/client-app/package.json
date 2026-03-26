@@ -8,7 +8,7 @@
     "@fluentui/react-file-type-icons": "^8.7.8",
     "@microsoft/mgt-element": "^2.6.1",
     "@microsoft/mgt-msal2-provider": "^2.6.1",
-    "@microsoft/mgt-react": "^2.6.1",
+    "@microsoft/mgt-react": "^4.6.0",
     "@testing-library/jest-dom": "^5.16.5",
     "@testing-library/react": "^12.x",
     "@testing-library/user-event": "^12.5.0",
